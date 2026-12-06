@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme (Diamond Crystal default) -->
+    <style name="Base.Theme.MusicPlayer" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/crystal_primary_light</item>
+        <item name="colorOnPrimary">@color/crystal_onPrimary_light</item>
+        <item name="colorPrimaryContainer">@color/crystal_primaryContainer_light</item>
+        <item name="colorOnPrimaryContainer">@color/crystal_onPrimaryContainer_light</item>
+        <item name="colorSecondary">@color/crystal_secondary_light</item>
+        <item name="colorSurface">@color/crystal_surface_light</item>
+        <item name="colorOnSurface">@color/crystal_onSurface_light</item>
+        <item name="colorSurfaceVariant">@color/crystal_surfaceVariant_light</item>
+        <item name="colorOnSurfaceVariant">@color/crystal_onSurfaceVariant_light</item>
+    </style>
+
+    <style name="Theme.MusicPlayer" parent="Base.Theme.MusicPlayer" />
+</resources>

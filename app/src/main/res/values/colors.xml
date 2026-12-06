@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Diamond Crystal Theme Colors (Default) -->
+    <color name="crystal_primary_light">#00B4D8</color>
+    <color name="crystal_onPrimary_light">#FFFFFF</color>
+    <color name="crystal_primaryContainer_light">#CAF0F8</color>
+    <color name="crystal_onPrimaryContainer_light">#03045E</color>
+    <color name="crystal_secondary_light">#0077B6</color>
+    <color name="crystal_surface_light">#F0F8FA</color>
+    <color name="crystal_onSurface_light">#0B131A</color>
+    <color name="crystal_surfaceVariant_light">#D8EEF3</color>
+    <color name="crystal_onSurfaceVariant_light">#1C2A35</color>
+
+    <color name="crystal_primary_dark">#48CAE4</color>
+    <color name="crystal_onPrimary_dark">#03045E</color>
+    <color name="crystal_primaryContainer_dark">#0077B6</color>
+    <color name="crystal_onPrimaryContainer_dark">#CAF0F8</color>
+    <color name="crystal_secondary_dark">#90E0EF</color>
+    <color name="crystal_surface_dark">#0B131A</color>
+    <color name="crystal_onSurface_dark">#CAF0F8</color>
+    <color name="crystal_surfaceVariant_dark">#16222D</color>
+    <color name="crystal_onSurfaceVariant_dark">#ADE8F4</color>
+</resources>

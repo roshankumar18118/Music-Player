@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/LibraryFragment">
+
+    <fragment
+        android:id="@+id/LibraryFragment"
+        android:name="com.example.musicplayer.LibraryFragment"
+        android:label="Music Library"
+        tools:layout="@layout/fragment_library">
+
+        <action
+            android:id="@+id/action_FirstFragment_to_SecondFragment"
+            app:destination="@id/NowPlayingFragment" />
+        <action
+            android:id="@+id/action_LibraryFragment_to_NowPlayingFragment"
+            app:destination="@id/NowPlayingFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/NowPlayingFragment"
+        android:name="com.example.musicplayer.NowPlayingFragment"
+        android:label="Now Playing"
+        tools:layout="@layout/fragment_now_playing">
+
+        <action
+            android:id="@+id/action_SecondFragment_to_FirstFragment"
+            app:destination="@id/LibraryFragment" />
+        <action
+            android:id="@+id/action_NowPlayingFragment_to_LibraryFragment"
+            app:destination="@id/LibraryFragment" />
+    </fragment>
+</navigation>

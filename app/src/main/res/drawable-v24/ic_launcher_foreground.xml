@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- White Note Head (Circle at bottom left) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,70 A11,11 0,1,1 60,70 A11,11 0,1,1 38,70 z" />
+
+    <!-- Stem & Flag (Musical Note Stem and Beam facing right) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M56,68 L56,32 C56,30.5 57.2,29.3 58.7,29.5 C68,31 75,37 75,46 C75,47.5 73.8,48.7 72.3,48.5 C66,47.5 60.5,43 59,38 L59,68 C59,69.5 57.5,70 56,70 z" />
+</vector>
